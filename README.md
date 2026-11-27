@@ -1,6 +1,12 @@
 # dsh-time-ink
 
-> **状态：已退役（2026-09-09）** —— 官方 `@deepseek-ai/dsh-time-context` 提供同功能且更完整
+> **本机现状（2026-10-26 核实）：在跑，没退役。** 服务器这格（`DSH_HOME=~/.dsh-kokonoe`）的 web profile
+> `dsh.profile.bundles` 末位仍是 `dsh-time-ink`，profile 里没有任何 `time-context` 行；
+> 每个用户回合首步注入一条 `当前时间：YYYY-MM-DD HH:mm`，会话存档里来源是
+> `source.kind = "plugin:dsh-time-ink"`（2026-10-26 11:17 那条就是）。下段的「已退役」只描述
+> **W 机**（Windows，`~/.dsh/profiles/web`）2026-09-09 那次迁移，别拿它判断本机。
+>
+> **W 机记录：已退役（2026-09-09）** —— 官方 `@deepseek-ai/dsh-time-context` 提供同功能且更完整
 > （ISO 时间 + IANA 时区 + 浏览器时区策略 + 经过时长、`refreshIntervalMs` 节流、持久 user 消息）。
 > 用户决定「既然官方有，就用官方的」。本仓库保留为设计记录，**不再维护**。
 > 迁移记录：`~/.dsh/profiles/web/package.json` 的 bundles 已把 `dsh-time-ink` 换成
