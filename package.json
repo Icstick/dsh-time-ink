@@ -1,7 +1,7 @@
 {
   "name": "dsh-time-ink",
   "description": "给每次用户消息注入当前系统时间：回合首步时钟戳（模型可见、折叠呈现、缓存近无损）",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "main": "./src/index.mjs",
   "exports": {
@@ -24,7 +24,7 @@
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.1",
-    "@deepseek-ai/dsh-llm": ">=0.1.0-rc.8 <0.2.0",
+    "@deepseek-ai/dsh-llm": ">=0.1.0-rc.8 <0.3.0",
     "@deepseek-ai/schemastery": ">=3.0.0"
   },
   "scripts": {

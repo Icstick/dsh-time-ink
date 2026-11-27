@@ -45,7 +45,7 @@ export function apply(ctx, config = {}) {
       if (throttle.propose(sessionId, text) === null) return decision
       decision.messages.push(createUserMessage({
         content: [{ type: 'text', text }],
-        source: { kind: 'plugin', plugin: PLUGIN },
+        source: { kind: `plugin:${PLUGIN}` },
       }))
     } catch (err) {
       // fail-open：注入故障不得阻断 turn。
